@@ -19,6 +19,12 @@ Kronecker symbol (p|6) = (-6|p), not the Jacobi symbol
 (6|p); the two differ when p ≡ 3 (mod 4).
 
 **Files.**
+- `A191059.lean` — self-contained Lean 4 formalization (no
+  imports): the main theorem `detlefs_A191059_nat` proves, for
+  every natural number n, the three-way equivalence
+  (n|6) = -1 ⟺ (n mod 6)(F(n) mod 6) = 5 ⟺ n mod 24 ∈
+  {13, 17, 19, 23}. Verified with Lean 4.36.0: compiles clean,
+  axioms [propext, Quot.sound] only (no sorryAx).
 - `a191059-verify.py` — independent check: the Pisano table
   of F mod 6, the three-way equivalence (symbol = -1 ⟺
   n mod 24 ∈ {13, 17, 19, 23} ⟺ product = 5) for all
