@@ -22,6 +22,14 @@ contradicting the maximality of q. So the residue is 0 iff k = q,
 i.e. iff k is prime.
 
 **Files.**
+- `A036234.lean` — self-contained Lean 4 formalization (no
+  imports): the Lucas congruence `lucas_choose_mul_prime`,
+  claim 1 (`detlefs_A036234_claim1`) and claim 2
+  (`detlefs_A036234_claim2`). Claim 2 takes Bertrand's
+  postulate as an explicit named hypothesis argument
+  (`hBertrand : BertrandPostulate`), not an axiom. Verified
+  with Lean 4.36.0: compiles clean, standard axioms only
+  (no sorryAx).
 - `a036234-verify.py` — exact-computation checks: the Lucas
   congruence for k < 60 over the first 25 primes, claim 1 for
   k < 300, claim 2 for 2 ≤ k < 2000 (0 mismatches throughout).
