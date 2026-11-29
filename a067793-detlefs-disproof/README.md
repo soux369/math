@@ -27,6 +27,14 @@ so S(385) ≡ 0 (mod 385); but φ(385) = 240 < 770/3 = 2·385/3, so
   17017 = 7·11·13·17).
 
 **Files.**
+- `A067793.lean` — self-contained Lean 4 formalization (no
+  imports): `sumSq_mod_eq_zero_iff` (S(n) ≡ 0 (mod n) ⟺
+  gcd(n, 6) = 1), the counterexample at n = 385
+  (`counterexample_385`, φ(385) = 240), the direct negation
+  of Detlefs's claimed equivalence (`detlefs_A067793_false`),
+  and the inclusion A067793 ⊆ {n : S(n) ≡ 0 (mod n)}.
+  Verified with Lean 4.36.0: compiles clean, standard axioms
+  only (no sorryAx).
 - `a067793-verify.py` — exact-arithmetic verification: the S-set
   characterization for n ≤ 100,000; the product characterization and
   the one-directional mismatch count for nonprime n ≤ 200,000

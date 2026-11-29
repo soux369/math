@@ -81,12 +81,15 @@ formalization known to us (checked 2026-11-27).
 Proves Detlefs's 2011 "appears" comment: the positions of the
 primes ≡ 3 (mod 4) are exactly the indices k with
 binomial(prime(k), 3) odd (one application of Lucas's theorem).
+Lean 4 formalization included.
 *Priority note:* no earlier proof found (checked 2026-11-27).
 
 ### A036234: Detlefs's two binomial claims — `a036234-detlefs/`
 Proves Detlefs's 2013 claims decoding a(n) = π(n) + 1 via
 binomial(k·prime(i), prime(i)) mod prime(i) (Lucas's theorem;
 Bertrand's postulate for the primality criterion).
+Lean 4 formalization included (claim 2 takes Bertrand's postulate
+as an explicit named hypothesis, not an axiom).
 *Priority note:* no earlier proof found (checked 2026-11-27).
 
 ### A067793: Detlefs's claim is false — `a067793-detlefs-disproof/`
@@ -94,6 +97,7 @@ Disproves Detlefs's 2011 claim (counterexample 385 = 5·7·11) and
 gives the corrected picture: S(n) ≡ 0 (mod n) ⟺ gcd(n, 6) = 1, and
 φ(n) > 2n/3 ⟺ Π(1 − 1/p) > 2/3, with no bound on the number of
 distinct prime factors (smallest 3-prime member 715).
+Lean 4 formalization included.
 *Priority note:* no earlier disproof found (checked 2026-11-27).
 
 ### A033199 + A084865: Detlefs's Fibonacci characterizations — `a033199-a084865-detlefs/`
