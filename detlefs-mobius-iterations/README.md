@@ -30,6 +30,14 @@ d = 1, −1, −4, 2(−1)^n respectively.
 
 ## Verification
 
+`MobiusIterations.lean` — self-contained Lean 4 formalization
+(no imports): the four theorems `detlefs_A003462`,
+`detlefs_A007051`, `detlefs_A168607`, `detlefs_A152011` prove
+the closed forms over the rationals, via the closed forms of
+the powers of [[2, 1], [1, 2]] and [[1, 2], [2, 1]]. Verified
+with Lean 4.36.0: compiles clean, axioms [propext, Quot.sound]
+only (no sorryAx).
+
 `verify.py` recomputes all four identities in exact rational
 arithmetic for n = 0..30 in claim (i) and n = 1..30 in claims
 (ii)–(iv) (0 mismatches) and checks the closed

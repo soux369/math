@@ -128,7 +128,7 @@ Lean 4 formalization included.
 Proves Detlefs's 2014 claim: (p|6) = -1 (Kronecker) iff
 (p mod 6)(F(p) mod 6) = 5 — both sides depend only on
 p mod 24 (Pisano period of F mod 6), and the good classes
-are exactly {13, 17, 19, 23}.
+are exactly {13, 17, 19, 23}. Lean 4 formalization included.
 *Priority note:* no earlier proof found (checked 2026-11-27).
 
 ### A019335: Detlefs's primitive-root characterization — `a019335-detlefs/`
@@ -145,6 +145,7 @@ s(n) = a(n)/(a(n) + c) for Möbius iterations: A003462 (c = +1),
 A007051 (c = −1), A168607 (c = −4; holds for all n ≥ 1, not only
 n > 1), A152011 (c = (−1)^n). Proof via the closed forms of the
 powers of [[2, 1], [1, 2]] and [[1, 2], [2, 1]].
+Lean 4 formalization included.
 *Priority note:* no earlier proof found (checked 2026-11-27).
 
 ## Conventions
