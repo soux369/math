@@ -17,6 +17,12 @@ p mod 5 ∈ {1, 4} or {2, 3}, and exactly 24 residue classes
 modulo 210 satisfy r^6 ≡ 1.
 
 **Files.**
+- `A045468.lean` — self-contained Lean 4 formalization (no
+  imports): the main theorem `detlefs_iff_A045468` proves, for
+  every prime p, p mod 5 ∈ {1, 4} ⟺ p^6 mod 210 = 1, via CRT
+  across 210 = 2 · 3 · 5 · 7, plus the p > 7 dichotomy
+  {1, 169}. Verified with Lean 4.36.0: compiles clean, axioms
+  [propext, Classical.choice, Quot.sound] only (no sorryAx).
 - `a045468-verify.py` — independent check: the small-prime
   table and the r^6 mod q tables for q ∈ {2, 3, 5, 7}, and
   the equivalence verified for all primes ≤ 50,000

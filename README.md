@@ -121,6 +121,7 @@ modulo 11 iff p^(5n) mod 11 has minimal period 2, repeating
 Proves Detlefs's 2011 claim: a prime p satisfies p mod 5 ∈ {1, 4}
 iff p^6 mod 210 = 1 (CRT across 210 = 2·3·5·7; for p > 7,
 p^6 mod 210 is 1 or 169 according to the mod-5 class).
+Lean 4 formalization included.
 *Priority note:* no earlier proof found (checked 2026-11-27).
 
 ### A191059: Detlefs's Fibonacci characterization — `a191059-detlefs/`
