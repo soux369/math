@@ -32,6 +32,16 @@ Write the analysis by gcd(5, k):
 
 ## Verification
 
+`A019335.lean` — self-contained Lean 4 formalization (no
+imports): `detlefs_A019335_part_a` proves the minimal pure
+period of (5^n mod k) is k − 1 iff k ∈ A019335 (with a robust
+variant covering eventual and 1-indexed periods), and
+`detlefs_A019335_part_b` proves every such prime is
+≡ 2 or 3 (mod 5). Period, order and φ are defined
+elementarily. Verified with Lean 4.36.0: compiles clean,
+axioms [propext, Classical.choice, Quot.sound] only
+(no sorryAx).
+
 `verify.py` checks, for all k < 3000, that
 {k : ord_k(5) = k − 1} is exactly the set of primes with
 primitive root 5 (181 values, k = 2 included), all of them

@@ -140,7 +140,7 @@ Proves Detlefs's 2014 claims: (5^n mod k) has exact period
 k − 1 iff k is a prime with primitive root 5, and every such
 prime is ≡ 2 or 3 (mod 5) (quadratic reciprocity; the case
 5 | k is handled by the exact preperiod/period analysis —
-eventually 0 only for k = 5^e).
+eventually 0 only for k = 5^e). Lean 4 formalization included.
 *Priority note:* no earlier proof found (checked 2026-11-27).
 
 ### Detlefs's Möbius-iteration identities — `detlefs-mobius-iterations/`
