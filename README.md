@@ -101,6 +101,8 @@ Lean 4 formalization included.
 *Priority note:* no earlier disproof found (checked 2026-11-27).
 
 ### A033199 + A084865: Detlefs's Fibonacci characterizations — `a033199-a084865-detlefs/`
+Lean 4 formalization included (Fibonacci side unconditional;
+Cox's sufficiency criteria as explicit named hypotheses).
 Proves Detlefs's 2014 claims: primes of the form x² + 6y² (resp.
 2x² + 3y²) are characterized by Fib(p) mod 6 conditions (Pisano
 period 24 + Cox's classical criteria for discriminant −24;
@@ -111,7 +113,9 @@ exceptions 2, 3 for the second form).
 Disproves Detlefs's claim on a(n) = binomial(n², n): for an odd
 prime p, a(p⁴) ≡ p⁴ (mod p¹²) ⟺ p is a Wolstenholme prime, so
 n = 16843⁴ is a counterexample (smallest among prime fourth
-powers; global minimality open).
+powers; global minimality open). Lean 4 formalization included
+(reduction and the 16843 Wolstenholme sum as explicit named
+hypotheses; the rest unconditional).
 *Priority note:* no earlier disproof found (checked 2026-11-27).
 
 ### A191060: Detlefs's period-2 characterization — `a191060-detlefs/`

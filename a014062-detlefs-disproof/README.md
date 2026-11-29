@@ -35,6 +35,17 @@ two distinct prime factors are excluded only up to n ≤ 20000
 the bundled scripts); n ≤ 2000 is verified exhaustively here.
 
 **Files.**
+- `A014062.lean` — self-contained Lean 4 formalization (no
+  imports). Unconditional: the absorption equivalence
+  a(n) ≡ n (mod n³) ⟺ binomial(n²−1, n−1) ≡ 1 (mod n²),
+  primality of 16843, the value 16843⁴ = 80478114820849201,
+  and that 16843⁴ is outside Detlefs's list. The disproof is
+  proved conditional on two explicit named hypotheses (not
+  axioms): `WolstenholmeReduction` (the square-zero
+  linearization in ℤ/p⁸ℤ) and `Wolstenholme16843` (the
+  decisive half-sum ≡ 0 (mod 16843²), verified numerically
+  by the scripts below). Verified with Lean 4.36.0: compiles
+  clean, axioms [propext, Quot.sound] only (no sorryAx).
 - `a014062-verify.py` — the arithmetic (n, n², n³), primality of
   16843, the decisive Wolstenholme sums at 16843 by direct modular
   computation (matching the claimed residues exactly), and the
