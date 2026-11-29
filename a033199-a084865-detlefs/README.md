@@ -25,6 +25,17 @@ p > 3; for p = 2, 3 both sides of the A033199 claim are false, and
 (their products are 2 and 6, not 25).
 
 **Files.**
+- `A033199A084865.lean` — self-contained Lean 4 formalization
+  (no imports). Unconditional: the Pisano period-24 table for
+  Fib mod 6, both Fibonacci conditions as mod-24 conditions,
+  the necessity direction of both Cox criteria, and the
+  p = 2, 3 edge cases. The sufficiency direction of Cox's
+  classical criteria is taken as explicit named hypotheses
+  (`CoxX2Plus6Y2Sufficiency`, `Cox2X2Plus3Y2Sufficiency`),
+  not axioms, so both Detlefs equivalences are proved
+  conditional on exactly those classical inputs. Verified
+  with Lean 4.36.0: compiles clean, standard axioms only
+  (no sorryAx).
 - `a033199-a084865-verify.py` — verification for all 5,133 primes
   ≤ 50,000: the Pisano table; both Cox criteria by direct
   representation search (0 mismatches); both Detlefs equivalences
