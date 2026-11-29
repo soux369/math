@@ -156,6 +156,38 @@ powers of [[2, 1], [1, 2]] and [[1, 2], [2, 1]].
 Lean 4 formalization included.
 *Priority note:* no earlier proof found (checked 2026-11-27).
 
+## Lean formalization status (as of 2026-11-29)
+
+All 19 result folders carry a self-contained Lean 4 formalization
+(no imports). Every file was compiled with Lean 4.36.0 and
+axiom-audited: no `sorryAx` anywhere; the only axioms used are the
+standard ones (`propext`, `Classical.choice`, `Quot.sound`) or
+fewer. The Lean files were drafted with AI assistance and then
+independently verified by compilation and the axiom audit; the
+prose proof in each folder remains the primary proof.
+
+16 of the 19 formalizations are fully unconditional. Three are
+conditional on explicit named hypotheses, passed as ordinary
+theorem arguments — never as axioms and never via `sorry` — so
+exactly what is assumed is visible in the statement itself:
+
+- `a036234-detlefs/`, claim 2: assumes Bertrand's postulate
+  (`hBertrand : BertrandPostulate`), a classical theorem that is
+  cited, not reproved, in this repository.
+- `a033199-a084865-detlefs/`: assumes the sufficiency directions
+  of Cox's classical criteria for discriminant −24
+  (`CoxX2Plus6Y2Sufficiency`, `Cox2X2Plus3Y2Sufficiency`). The
+  necessity directions and the Fibonacci side are proved
+  unconditionally. This matches the folder's prose proof, which
+  likewise cites Cox's criteria.
+- `a014062-detlefs-disproof/`: assumes `WolstenholmeReduction`
+  (the square-zero linearization in ℤ/p⁸ℤ) and
+  `Wolstenholme16843` (the decisive half-sum at p = 16843). The
+  latter is a finite computation that *is* verified directly by
+  the folder's bundled scripts; it is recorded as a hypothesis
+  only because Lean's kernel does not re-run a computation of
+  that size. Everything else in the disproof is unconditional.
+
 ## Conventions
 
 - One folder per result, named after the statement.
