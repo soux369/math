@@ -114,7 +114,7 @@ powers; global minimality open).
 Proves Detlefs's 2014 claim: a prime p is a quadratic nonresidue
 modulo 11 iff p^(5n) mod 11 has minimal period 2, repeating
 [1, 10] (Euler's criterion modulo 11; the prime 11 itself gives
-(1, 0, 0, ...)).
+(1, 0, 0, ...)). Lean 4 formalization included.
 *Priority note:* no earlier proof found (checked 2026-11-27).
 
 ### A045468: Detlefs's mod-210 characterization — `a045468-detlefs/`

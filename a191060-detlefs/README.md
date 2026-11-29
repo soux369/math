@@ -20,6 +20,12 @@ robust: it holds under the minimal-period, eventual-period, and
 1-based-indexing readings of Detlefs's wording alike.
 
 **Files.**
+- `A191060.lean` — self-contained Lean 4 formalization (no
+  imports): the main theorem `detlefs_iff_A191060` proves, for
+  every prime p, quadratic nonresidue modulo 11 ⟺ minimal
+  period 2 repeating [1, 10], plus the eventual-period and
+  1-based readings. Verified with Lean 4.36.0: compiles clean,
+  axioms [propext, Quot.sound] only (no sorryAx).
 - `a191060-verify.py` — independent check: the squaring and
   fifth-power tables modulo 11 (including the exact decompositions
   r^5 = 11q + c), and the equivalence verified for all primes
