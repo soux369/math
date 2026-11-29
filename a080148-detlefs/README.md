@@ -14,6 +14,11 @@ binomial(2, 3) = 0.) Hence {k : binomial(prime(k), 3) odd} =
 increasing enumerations.
 
 **Files.**
+- `A080148.lean` — self-contained Lean 4 formalization (no
+  imports): `choose_three_odd_iff` proves binomial(n, 3) odd
+  ⟺ n ≡ 3 (mod 4) for every n, hence for every prime.
+  Verified with Lean 4.36.0: compiles clean, axioms
+  [propext, Classical.choice, Quot.sound] only (no sorryAx).
 - `a080148-verify.py` — exhaustive check for all 9,592 primes
   ≤ 100,000 (0 mismatches), the position-set identity, and the exact
   counts π(5000) = 669 with 339 primes ≡ 3 (mod 4) up to 5000.
